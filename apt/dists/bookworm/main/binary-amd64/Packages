@@ -1,0 +1,29 @@
+Package: hello
+Architecture: amd64
+Version: 2.10-1
+Priority: optional
+Section: devel
+Maintainer: Beat Rubischon <beat.rubischon@adfinis-sygroup.ch>
+Installed-Size: 263
+Depends: libc6 (>= 2.14)
+Conflicts: hello-traditional
+Breaks: hello-debhelper (<< 2.9)
+Replaces: hello-debhelper (<< 2.9), hello-traditional
+Filename: ./pool/hello_2.10-1_amd64.deb
+Size: 46652
+MD5sum: e4947c2640142bdfe600211f2b0b7485
+SHA1: bf5c0b6821b3c8e27f004875fdc2aad848587950
+SHA256: 0d192583de07dd2b8141ec39dfea5da9926274fbc8ca7c66979616bcd11e3c9a
+SHA512: 50c9cb96c0080293ce08d3d47525098de3b59c7ca705ea3979fa4e3c850361833e74f057ebd145e7f4c5e0c46d781e15768d4ad007a8ea63221bfb95dc20c217
+Homepage: http://www.gnu.org/software/hello/
+Description: The "Hello World" program from GNU
+ The GNU Hello program produces a familiar, friendly greeting. Yes,
+ this is another implementation of the classic program that prints
+ "Hello, world!" when you run it.
+ .
+ However, unlike the minimal version often seen, GNU Hello processes
+ its argument list to modify its behavior, supports greetings in many
+ languages, and so on. The primary purpose of GNU Hello is to demonstrate
+ how to write other programs that do these things; it serves as a model
+ for GNU coding standards and GNU maintainer practices.
+

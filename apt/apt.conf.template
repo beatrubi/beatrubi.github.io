@@ -1,0 +1,7 @@
+APT::FTPArchive::Release {
+  Suite "${SUITE}";
+  Codename "${CODENAME}";
+  Architectures "${ARCH}";
+  Components "${COMPONENTS}";
+  Description "${DESC}";
+};
