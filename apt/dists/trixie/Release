@@ -1,0 +1,66 @@
+Architectures: amd64 i386 source
+Codename: trixie
+Components: main
+Date: Thu, 02 Oct 2025 07:51:17 +0000
+Description: Test Repo
+Suite: testing
+MD5Sum:
+ f7e104e0829a9b9011afe842b85ef9ce              143 Release
+ a650b0614fa3d44dea180fb08e906a89              355 main/Contents-amd64.bz2
+ a538a140038d6da26fc6bd0d01c669aa              299 main/Contents-amd64.gz
+ 0902e5a0182062319472ac442793db1b               28 main/Contents-i386.bz2
+ e62ff0123a74adfc6903d59a449cbdb0               40 main/Contents-i386.gz
+ 58437e9d6eded34ff71ed24240a349ac             1266 main/binary-amd64/Packages
+ f7da37d5494ac98ea3d28062bb1273d1              865 main/binary-amd64/Packages.bz2
+ 6a0eed0b6c0062901fc8a6f8564d008b              841 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-i386/Packages
+ 0902e5a0182062319472ac442793db1b               28 main/binary-i386/Packages.bz2
+ e62ff0123a74adfc6903d59a449cbdb0               40 main/binary-i386/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/source/Sources
+ 0902e5a0182062319472ac442793db1b               28 main/source/Sources.bz2
+ e62ff0123a74adfc6903d59a449cbdb0               40 main/source/Sources.gz
+SHA1:
+ c9752791583477f0e2c93256b4a70b4999fb1f23              143 Release
+ 9dacdab312bcd97562cb04761fae84a4000f1efa              355 main/Contents-amd64.bz2
+ 3dde6ff1f902dbe7502efd2ae57d1e4c54af8737              299 main/Contents-amd64.gz
+ dcddcbc89128ee4d36fe584b2a982131e8f70d53               28 main/Contents-i386.bz2
+ e3f4c61a216c2c9613cd3bdd1420dde095b296b3               40 main/Contents-i386.gz
+ 890b99da8e918767969bf4d4b407a43fa592d9ba             1266 main/binary-amd64/Packages
+ fa3c7cb342b716f38ed68826cfe54156e2ada7da              865 main/binary-amd64/Packages.bz2
+ 062db2c65d85758497e85ba26325b7b01464a5f2              841 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-i386/Packages
+ dcddcbc89128ee4d36fe584b2a982131e8f70d53               28 main/binary-i386/Packages.bz2
+ e3f4c61a216c2c9613cd3bdd1420dde095b296b3               40 main/binary-i386/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/source/Sources
+ dcddcbc89128ee4d36fe584b2a982131e8f70d53               28 main/source/Sources.bz2
+ e3f4c61a216c2c9613cd3bdd1420dde095b296b3               40 main/source/Sources.gz
+SHA256:
+ 26060aff6e3031fe7742b34d7f06f507625c90ce051a33ac742af79fd517c902              143 Release
+ dce52303ed44b9624cbe2b49d9b9f12381ab837aff1883bc2fe12f374f22c6d1              355 main/Contents-amd64.bz2
+ 0913c18b77db8af8088e137535aaa04bc3154eae652f90a4512cc4929fffc08a              299 main/Contents-amd64.gz
+ f43ffa97e8272d81422a41aa2b1599c418bd3c361fe23ebdd391676379dfe771               28 main/Contents-i386.bz2
+ e7ab72b8f37c7c9c9f6386fb8e3dfa40bf6fe4b67876703c5927e47cb8664ce4               40 main/Contents-i386.gz
+ eaa33694e6a190198e70a6d20ea80e9d876408c6cb2e5ff6fae579fa1881b9c5             1266 main/binary-amd64/Packages
+ 0dd493b4705cdb0061da39c811ad326691eafd5b36a9f0dd99d75a9c7d36affd              865 main/binary-amd64/Packages.bz2
+ 7aa7c92343762c9b671e3b09db2db979c6c7f687ddc6bad1a935a2dc9c6c4bab              841 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-i386/Packages
+ f43ffa97e8272d81422a41aa2b1599c418bd3c361fe23ebdd391676379dfe771               28 main/binary-i386/Packages.bz2
+ e7ab72b8f37c7c9c9f6386fb8e3dfa40bf6fe4b67876703c5927e47cb8664ce4               40 main/binary-i386/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/source/Sources
+ f43ffa97e8272d81422a41aa2b1599c418bd3c361fe23ebdd391676379dfe771               28 main/source/Sources.bz2
+ e7ab72b8f37c7c9c9f6386fb8e3dfa40bf6fe4b67876703c5927e47cb8664ce4               40 main/source/Sources.gz
+SHA512:
+ e8c13dd9ac872f08544ad6463f34aca0da1d5a97a4b5c353b2341fb1cda1e3a6522cc752b366a0ae604cdbb5c8db942bfb51cd5fa35c8c5e408f6d28d82593fe              143 Release
+ 7fe18e03d70c9cdc7a7a15c2396766cb21890e2aa6c748bc42d10ebd6d67a68f9c6e0b3ea918f1f81c64180ee6e900323815a2fbab692664bf64ba8034fe32a5              355 main/Contents-amd64.bz2
+ 348133344c289110b5f5b9eaaf00c9f6ca24a68f5a4eae181ca6e47ddcd894afc1bde5bf242c0bf744b1552ed30bbb1e029b0e5b1dbe326d451bfd81c5414549              299 main/Contents-amd64.gz
+ 37a17e9952eed92a1dfa196475721d1f8a96a58aac1a17e46a5df6b466a26655f151cc0b3b3005e442cd01feadf28ca095df66df47b7582992e1ceacc2cc632f               28 main/Contents-i386.bz2
+ 4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 main/Contents-i386.gz
+ 28a454707dcef121f67fb2557fa5fe71de905fa8e1b120356eba638eec67789c7738ea49d1886d97a716b7973b7167a1ac26ea793af9b5d5fa652f48a608ffee             1266 main/binary-amd64/Packages
+ a9919841e009017aa00bc5ffa3b8985422fa78b093bf2693f46980a963ed6a4d0ec46b579bc9b887ac2bb6722a3d845760ac1f566fd6acaf1f1e84807c5f86a2              865 main/binary-amd64/Packages.bz2
+ 0ab07e7fc3e74421c24d3cc90e88a2725a0ed2dd66282624e1c6ea09c1b7b7c6c531a62115ea05757858a7330bc9ad9283512acad107020bed9f51ff1daa03e1              841 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-i386/Packages
+ 37a17e9952eed92a1dfa196475721d1f8a96a58aac1a17e46a5df6b466a26655f151cc0b3b3005e442cd01feadf28ca095df66df47b7582992e1ceacc2cc632f               28 main/binary-i386/Packages.bz2
+ 4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 main/binary-i386/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/source/Sources
+ 37a17e9952eed92a1dfa196475721d1f8a96a58aac1a17e46a5df6b466a26655f151cc0b3b3005e442cd01feadf28ca095df66df47b7582992e1ceacc2cc632f               28 main/source/Sources.bz2
+ 4837cb0c747b88cd66d2e8a7cb7fe2808a8fd9f967e467810a0dddfee9befdef8891f3be5c26e319d2ac8a869cb9e39d5ba1fb484db73231cec9fd66d1d5df33               40 main/source/Sources.gz

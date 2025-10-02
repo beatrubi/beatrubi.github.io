@@ -1,0 +1,64 @@
+#!/usr/bin/env bash
+
+# Config
+export DESC="Demo Repository"
+export RELEASES="bookworm:stable trixie:testing"
+export COMPONENTS="main"
+export ARCH="amd64 i386 source"
+
+# Install tools
+# apt-utils for apt-ftparchive
+# gettext-base for envsubst
+apt install apt-utils sq gettext-base
+
+# generate a GPG key (This should be stored as a secret instead of being generated everytime! 
+# TODO: This file needs to be outside of the repo directory and come from a secret
+sq key generate -e priv.key
+# the gpgkey.asc file should be 
+sq key extract-cert priv.key > gpgkey.asc
+# keyring requires binary format
+#sq key extract-cert -B priv.cert > /usr/share/keyrings/local.gpg
+
+# Move files to pool
+# TODO: This file assumes all packages are in the current directory
+mkdir -p pool/$COMP
+mv *{.deb,.dsc,.ddeb} pool/$COMP/
+mv *tar *tar.gz *tar.xz pool/$COMP/
+
+# If a db exists, remove it
+rm -f *db
+
+# Generate a repository structure for each Release
+# DO NOT QUOTE
+for pair in $RELEASES; do
+  export CODENAME="${pair%%:*}"
+  export SUITE="${pair##*:}"
+  # We need to manually create the folder structure for each Release/component/arch
+  # Don't quote!
+  rm -rf "dists/${CODENAME}"
+  for comp in $COMPONENTS; do
+    for arch in $ARCH; do
+      if test $arch = "source"; then
+	# Source doesn't need the `binary` prefix
+        mkdir -p "dists/${CODENAME}/${comp}/${arch}"
+      else
+        mkdir -p "dists/${CODENAME}/${comp}/binary-${arch}"
+      fi
+    done
+  done
+  # beware of filesystems not supporting this!
+  ln -s dists/${CODENAME} dists/${SUITE}
+
+  # Gnerate temporary db
+  apt-ftparchive generate -c=<(envsubst < apt.conf.template) <(envsubst <aptgenerate.conf.template)
+  # Generate package lists
+  apt-ftparchive packages -c=<(envsubst < apt.conf.template) <(envsubst <aptgenerate.conf.template)
+  # Generate Release file(s) and sign them
+  apt-ftparchive release -c=<(envsubst < apt.conf.template) dists/$CODENAME >dists/${CODENAME}/Release
+  sq sign --signer-key priv.key dists/$CODENAME/Release --detached -o dists/$CODENAME/Release.gpg
+  sq sign --signer-key priv.key --cleartext-signature dists/$CODENAME/Release -o dists/$CODENAME/InRelease
+done
+# Remove existing DB
+rm *db
+# TODO: We want to have a key that's reusable!
+rm priv.key
